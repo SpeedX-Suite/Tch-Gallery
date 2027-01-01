@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TCH Gallery</string>
+    <string name="app_tagline">Fast, lightweight gallery for TCH phones</string>
+
+    <string name="tab_photos">Photos</string>
+    <string name="tab_albums">Albums</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="search_hint">Search album name…</string>
+    <string name="search_photos_hint">Search date or name…</string>
+
+    <string name="permission_title">Photo access required</string>
+    <string name="permission_body">To show your gallery, the app needs to read images on this device. Nothing is ever uploaded.</string>
+    <string name="permission_grant">Allow access</string>
+    <string name="permission_limited">Limited access is active; only selected photos are shown.</string>
+    <string name="permission_manage">Manage allowed photos</string>
+    <string name="permission_open_settings">App settings</string>
+
+    <string name="empty_gallery">No photos found</string>
+    <string name="empty_gallery_hint">New photos on your storage will appear here automatically.</string>
+    <string name="empty_albums">No albums yet</string>
+    <string name="empty_favorites">No favorites yet</string>
+    <string name="empty_favorites_hint">Tap the heart in the viewer to keep a photo here.</string>
+    <string name="empty_search">Nothing matched your search</string>
+
+    <string name="loading">Loading…</string>
+    <string name="error_load">Couldn\'t load photos</string>
+    <string name="retry">Try again</string>
+
+    <string name="photo_count">%1$d photos</string>
+    <string name="album_photos">%1$d items</string>
+    <string name="selected_count">%1$d selected</string>
+
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_favorite">Add to favorites</string>
+    <string name="action_unfavorite">Remove from favorites</string>
+    <string name="action_info">Details</string>
+    <string name="action_open_with">Open with…</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_clear_selection">Clear selection</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_edit">Edit</string>
+
+    <string name="delete_confirm_title">Delete photos</string>
+    <string name="delete_confirm_body">Delete %1$d photo(s)? This cannot be undone.</string>
+    <string name="delete_done">%1$d photo(s) deleted</string>
+    <string name="delete_failed">Delete failed</string>
+    <string name="delete_confirm_system">Confirm deletion in the system dialog</string>
+
+    <string name="info_title">Photo details</string>
+    <string name="info_name">File name</string>
+    <string name="info_album">Album</string>
+    <string name="info_size">Size</string>
+    <string name="info_resolution">Resolution</string>
+    <string name="info_date">Date</string>
+    <string name="info_path">Path</string>
+    <string name="info_unknown">Unknown</string>
+
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_grid">Grid columns</string>
+    <string name="settings_columns_value">%1$d columns</string>
+    <string name="settings_media">Media</string>
+    <string name="settings_show_hidden">Show hidden folders</string>
+    <string name="settings_show_hidden_desc">Include folders like .thumbnails</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_developer">Developer</string>
+    <string name="settings_developer_name">AmirHossein Moeini</string>
+    <string name="settings_signature">Designed &amp; Developed by AmirHossein Moeini</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_body">This app works fully offline, collects and sends no data, and only reads photos stored on this device.</string>
+    <string name="settings_about_body">TCH Gallery is a lightweight, fast, ad-free photo viewer tuned for TCH phones on Android 12 and newer.</string>
+    <string name="settings_license">Libraries: Jetpack Compose, Material 3, Coil</string>
+
+    <string name="cd_photo">Photo</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_select">Select</string>
+</resources>

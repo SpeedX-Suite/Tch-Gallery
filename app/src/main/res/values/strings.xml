@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">گالری TCH</string>
+    <string name="app_tagline">گالری سریع و سبک برای گوشی‌های TCH</string>
+
+    <string name="tab_photos">تصاویر</string>
+    <string name="tab_albums">آلبوم‌ها</string>
+    <string name="tab_favorites">محبوب‌ها</string>
+    <string name="tab_settings">تنظیمات</string>
+
+    <string name="search_hint">جست‌وجوی نام آلبوم…</string>
+    <string name="search_photos_hint">جست‌وجوی تاریخ یا نام…</string>
+
+    <string name="permission_title">دسترسی به تصاویر لازم است</string>
+    <string name="permission_body">برای نمایش گالری، برنامه به خواندن تصاویر گوشی نیاز دارد. هیچ تصویری به اینترنت ارسال نمی‌شود.</string>
+    <string name="permission_grant">اجازه دسترسی</string>
+    <string name="permission_limited">دسترسی محدود فعال است؛ فقط تصاویر انتخاب‌شده نمایش داده می‌شوند.</string>
+    <string name="permission_manage">مدیریت تصاویر مجاز</string>
+    <string name="permission_open_settings">تنظیمات برنامه</string>
+
+    <string name="empty_gallery">هیچ تصویری پیدا نشد</string>
+    <string name="empty_gallery_hint">تصاویر جدید در حافظه گوشی به‌صورت خودکار اینجا نمایش داده می‌شوند.</string>
+    <string name="empty_albums">آلبومی وجود ندارد</string>
+    <string name="empty_favorites">هنوز تصویری را محبوب نکرده‌اید</string>
+    <string name="empty_favorites_hint">با زدن آیکون قلب در نمایشگر تصویر، آن را اینجا نگه دارید.</string>
+    <string name="empty_search">نتیجه‌ای یافت نشد</string>
+
+    <string name="loading">در حال بارگذاری…</string>
+    <string name="error_load">بارگذاری تصاویر با خطا روبه‌رو شد</string>
+    <string name="retry">تلاش دوباره</string>
+
+    <string name="photo_count">%1$d تصویر</string>
+    <string name="album_photos">%1$d مورد</string>
+    <string name="selected_count">%1$d انتخاب‌شده</string>
+
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_favorite">افزودن به محبوب‌ها</string>
+    <string name="action_unfavorite">حذف از محبوب‌ها</string>
+    <string name="action_info">اطلاعات</string>
+    <string name="action_open_with">باز کردن با…</string>
+    <string name="action_select_all">انتخاب همه</string>
+    <string name="action_clear_selection">لغو انتخاب</string>
+    <string name="action_close">بستن</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_edit">ویرایش</string>
+
+    <string name="delete_confirm_title">حذف تصویر</string>
+    <string name="delete_confirm_body">آیا از حذف %1$d تصویر مطمئن هستید؟ این عمل قابل بازگشت نیست.</string>
+    <string name="delete_done">%1$d تصویر حذف شد</string>
+    <string name="delete_failed">حذف انجام نشد</string>
+    <string name="delete_confirm_system">تأیید حذف در پنجره سیستم</string>
+
+    <string name="info_title">اطلاعات تصویر</string>
+    <string name="info_name">نام فایل</string>
+    <string name="info_album">آلبوم</string>
+    <string name="info_size">حجم</string>
+    <string name="info_resolution">ابعاد</string>
+    <string name="info_date">تاریخ</string>
+    <string name="info_path">مسیر</string>
+    <string name="info_unknown">نامشخص</string>
+
+    <string name="settings_appearance">ظاهر</string>
+    <string name="settings_theme">پوسته برنامه</string>
+    <string name="settings_theme_system">هماهنگ با سیستم</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تیره</string>
+    <string name="settings_grid">تعداد ستون‌های شبکه</string>
+    <string name="settings_columns_value">%1$d ستون</string>
+    <string name="settings_media">رسانه</string>
+    <string name="settings_show_hidden">نمایش پوشه‌های مخفی</string>
+    <string name="settings_show_hidden_desc">پوشه‌هایی مانند .thumbnails نمایش داده می‌شوند</string>
+    <string name="settings_about">درباره برنامه</string>
+    <string name="settings_version">نسخه %1$s</string>
+    <string name="settings_developer">توسعه‌دهنده</string>
+    <string name="settings_developer_name">امیرحسین معینی</string>
+    <string name="settings_signature">Designed &amp; Developed by AmirHossein Moeini</string>
+    <string name="settings_privacy">حریم خصوصی</string>
+    <string name="settings_privacy_body">این برنامه کاملاً آفلاین کار می‌کند، هیچ داده‌ای جمع‌آوری یا ارسال نمی‌کند و تنها به تصاویر موجود در همین گوشی دسترسی دارد.</string>
+    <string name="settings_about_body">گالری TCH یک نمایشگر تصویر سبک، سریع و بدون تبلیغ است که برای گوشی‌های TCH و اندروید ۱۲ به بالا بهینه شده است.</string>
+    <string name="settings_license">کتابخانه‌ها: Jetpack Compose، Material 3، Coil</string>
+
+    <string name="cd_photo">تصویر</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_more">گزینه‌های بیشتر</string>
+    <string name="cd_favorite">محبوب</string>
+    <string name="cd_select">انتخاب</string>
+</resources>

@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- قاب عکس -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,34h48a4,4 0 0 1 4,4v32a4,4 0 0 1 -4,4h-48a4,4 0 0 1 -4,-4v-32a4,4 0 0 1 4,-4z" />
+    <!-- کوه -->
+    <path
+        android:fillColor="#FF0F766E"
+        android:pathData="M32,68l13,-18l9,11l7,-8l15,15z" />
+    <!-- خورشید -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M66,45m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+</vector>
